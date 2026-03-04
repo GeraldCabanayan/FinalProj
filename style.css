@@ -1,0 +1,23 @@
+
+
+/*=========Variables CSS=========*/
+:root{
+    --header-height: 3.5rem;
+    /* Colors */
+
+    --first-color: #4b49ac;
+    --first-color-light: #c9c8f1;
+    --first-color-alt: #f1f1f1;
+    --title-color: #000;
+    --text-color: #000; 
+    --white-color: #fff;
+    --gray-color: #f1f1f1;
+    --body-color: #f1f1f1;
+    --body-color-alt: #f1f1f1;
+    --container-color: #f1f1f1;
+
+        /* Font and typography */
+        /*--0.5rem = 8px|1rem = 16px */
+        
+
+}

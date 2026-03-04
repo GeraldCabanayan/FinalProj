@@ -1,0 +1,59 @@
+========== HEADER & NAV ==========
+.nav__logo
+Once Piece
+
+.nav__link
+Home - Menu - Cart - About Us - Contact
+
+========== SECTION HOME ==========
+.home__title
+Ahoy! Enjoy Delicious <br> <span>One Piece-Inspired Foods</span>
+
+.home__description
+Join our pirate crew and feast on dishes inspired by your favorite One Piece characters. Every meal is crafted with adventure and flavor in mind!
+
+.button
+Order Now
+
+.home__text
+海 <br> 味
+
+========== SECTION MENU ==========
+.menu__title
+Our Pirate Menu
+
+.menu__description
+Choose your bounty! From Luffy’s favorite meat to Sanji’s gourmet creations, every dish is a treasure.
+
+.menu__item
+Gomu Gomu Ramen - Php 150
+Chopper’s Cotton Candy - Php 80
+Zoro’s Triple Sword Skewers - Php 200
+Nami’s Tropical Salad - Php 120
+
+.button
+Add to Cart
+
+========== SECTION CART ==========
+.cart__title
+Your Treasure Chest
+
+.cart__description
+Review your bounty, update quantities, and prepare to set sail with your delicious order.
+
+.button
+Checkout
+
+========== SECTION CHECKOUT ==========
+.checkout__title
+Finalize Your Order
+
+.checkout__description
+Fill in your details below to complete your pirate feast.
+
+.button
+Place Order
+
+========== SECTION FOOTER ==========
+.footer__text
+© 2026 Once Piece Restaurant - All rights reserved
